@@ -136,4 +136,4 @@ Credits
 Thanks to the REFramework project for making lightweight runtime scripting possible.
 Thanks also to the author of ItemBelt, Zephyr. ItemBelt’s current Dark Arisen implementation was extremely useful for confirming the correct Heatstone item data and the game’s native item-use path.
 Thanks to jeremy bentham for inspiring me to make people happy! The image is of jeremy bentham.
-GPT 5.6 (medium and high thinking mode).
+GPT 5.6 (medium and high thinking mode) and GPT 6.3 Astra on medium thinking mode (as of 17 December 2026).
